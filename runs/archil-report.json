@@ -1,0 +1,148 @@
+{
+  "mode": "archil",
+  "winner": "schema-first",
+  "leaderboard": [
+    {
+      "agent": "schema-first",
+      "correct": 38,
+      "total": 38,
+      "score": 100.0,
+      "records": 5,
+      "rejected": [
+        "F-600",
+        "G-700"
+      ]
+    },
+    {
+      "agent": "fuzzy",
+      "correct": 32,
+      "total": 38,
+      "score": 84.21,
+      "records": 7,
+      "rejected": []
+    },
+    {
+      "agent": "conservative",
+      "correct": 8,
+      "total": 38,
+      "score": 21.05,
+      "records": 4,
+      "rejected": [
+        "B-200",
+        "C-300",
+        "D-400"
+      ]
+    }
+  ],
+  "winning_records": [
+    {
+      "id": "A-100",
+      "customer": "Ada Lovelace",
+      "email": "ada@example.com",
+      "city": "New York",
+      "date": "2026-12-02",
+      "amount_usd": 1200.0,
+      "status": "shipped",
+      "priority": "high"
+    },
+    {
+      "id": "B-200",
+      "customer": "Grace Hopper",
+      "email": "grace@example.com",
+      "city": "London",
+      "date": "2026-12-03",
+      "amount_usd": 110.0,
+      "status": "delivered",
+      "priority": "medium"
+    },
+    {
+      "id": "C-300",
+      "customer": "Alan Turing",
+      "email": "alan@example.com",
+      "city": "London",
+      "date": "2026-12-04",
+      "amount_usd": 100.0,
+      "status": "pending",
+      "priority": "low"
+    },
+    {
+      "id": "D-400",
+      "customer": "Katherine Johnson",
+      "email": "katherine@example.com",
+      "city": "San Francisco",
+      "date": "2026-12-05",
+      "amount_usd": 98.0,
+      "status": "shipped",
+      "priority": "high"
+    },
+    {
+      "id": "E-500",
+      "customer": "Margaret Hamilton",
+      "email": "margaret@example.com",
+      "city": "Boston",
+      "date": "2026-12-06",
+      "amount_usd": 45.5,
+      "status": "pending",
+      "priority": "medium"
+    }
+  ],
+  "disk_id": "dsk-00000000002a9a7d",
+  "disk_name": "sleigh-race-1797117638",
+  "exec_calls": 5,
+  "agent_timing": [
+    {
+      "executeMs": 629,
+      "queueMs": 1860,
+      "totalMs": 2489
+    },
+    {
+      "executeMs": 655,
+      "queueMs": 1859,
+      "totalMs": 2514
+    },
+    {
+      "executeMs": 271,
+      "queueMs": 1128,
+      "totalMs": 1399
+    }
+  ],
+  "disk_kept": false,
+  "transport_calls": [
+    {
+      "call": "POST /api/disks",
+      "seconds": 0.501
+    },
+    {
+      "call": "POST /api/disks/{id}/exec seed",
+      "seconds": 4.586
+    },
+    {
+      "call": "POST /api/disks/{id}/exec agent=schema-first",
+      "seconds": 2.24
+    },
+    {
+      "call": "POST /api/disks/{id}/exec agent=conservative",
+      "seconds": 3.162
+    },
+    {
+      "call": "POST /api/disks/{id}/exec agent=fuzzy",
+      "seconds": 3.256
+    },
+    {
+      "call": "POST /api/disks/{id}/exec judge",
+      "seconds": 2.872
+    }
+  ],
+  "cleanup": {
+    "disk_deleted": true,
+    "disk_count_after_delete": 0
+  },
+  "usage_check": {
+    "before_cost_usd": 0.0,
+    "after_cost_usd": 0.0,
+    "note": "billing usage API (1d granularity) still showed 0 immediately after the run; delta not yet posted"
+  },
+  "run_date": "2026-12-13",
+  "region": "aws-us-east-1",
+  "exec_size": "1 vCPU / 512 MiB each"
+}

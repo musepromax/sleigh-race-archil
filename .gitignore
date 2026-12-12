@@ -1,0 +1,5 @@
+__pycache__/
+runs/*
+!runs/archil-report.json
+.env
+*.pyc
